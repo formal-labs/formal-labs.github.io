@@ -77,4 +77,14 @@ description: "Онлайн-курс «Современные теории тип
 **Исчисления построений: основа Rocq и Lean**<br />
 [слайды](/typetheory/slides-08.pdf) · [видео](https://us02web.zoom.us/clips/share/UpkhTz9ZQ7qcUPzOqPNm3Q)
 
+## Special
+
+**Корректная чистая система типов с рангами в качестве сортов и Type-in-Type**<br />
+[видео](https://us02web.zoom.us/clips/share/Uid9dedoSo2cNulCQvgtJg)
+
+## Лекция 9
+
+**Рефаинмент-типы и жидкие типы**<br />
+[видео](https://us02web.zoom.us/clips/share/6Zrkk1FdTrifULwiyi3K-g)
+
 Лекции проходят <a href="https://us02web.zoom.us/j/85792683781?pwd=Bu95LejaCO48RkqfcmeWfeXfWjG5ia.1">тут</a>.

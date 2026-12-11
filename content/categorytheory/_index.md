@@ -66,4 +66,9 @@ n. Топосы
 **Комбинаторная теория категорий**<br />
 [видео](https://us02web.zoom.us/clips/share/QlymiKlRR-KxuMWFutz5LA)
 
+## Лекция 10
+
+**Монады**<br />
+[видео](https://us02web.zoom.us/clips/share/9eWjy5b3SSetsodQOOp0Jw)
+
 Лекции проходят <a href="https://us02web.zoom.us/j/85792683781?pwd=Bu95LejaCO48RkqfcmeWfeXfWjG5ia.1">тут</a>.
